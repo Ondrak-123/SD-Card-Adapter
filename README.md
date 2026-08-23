@@ -13,6 +13,12 @@ OSHWLAB PUBLIC LINK: https://oshwlab.com/ondrak123/project_vavbtokb
 - 4 Layer Board, (Each layer having a ground pour). First layer (Top): Signals, Data lines, Second layer (Inner1): pure ground, no normal traces, Third layer (Inner2): power, 5V, 3,3V and nets like SDPWR, BIGSDPWR, Fourth layer (Bottom): signal traces that did not fit on the first layer, and everything else that didnt fit on top.
 - Each data line (D+, D-) should have impedance of around 90R, also the traces should be the same width, lenght and spacing.
 
+## BOM:
+<img width="1166" height="668" alt="image" src="https://github.com/user-attachments/assets/3be64008-c260-4555-b44e-deb67f32919a" />
+<img width="1882" height="723" alt="image" src="https://github.com/user-attachments/assets/02fd9b94-4562-481e-bfa1-15335e23831e" />
+
+
+
 ## Schematic:
 <img width="1107" height="747" alt="image" src="https://github.com/user-attachments/assets/20269c4f-01f3-4e57-a913-4dd5299e460f" />
 
