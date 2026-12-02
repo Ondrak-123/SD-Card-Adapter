@@ -8,6 +8,8 @@
 
 ## Introduction
 **- This is an SD + micro SD card to USB A adapter, that supports USB 2.0.**
+- I made this so I can use SD and micro SD cards on my PC that does not support them! I saw some adapters online and just though to myself why not build one?!
+
 #### **Parts, usage, description:**
 - The main chip for this project will be GL823K from Genesys Logic, that supports USB 2.0 (High-Speed 480 Mbps), this chip is great thanks to its simplicity since it has integrated 5V to 3V3, 3V3 to 1V8 regulators and it also has a crystal integrated so no external crystal or timing capacitors needed. (The datasheet for this can be found at alldatasheet.com.
 - LED included to show its status.
